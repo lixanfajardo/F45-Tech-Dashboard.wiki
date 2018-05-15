@@ -6,7 +6,7 @@ A project submitted for Bywave Phillippine Inc. This project intended to help th
 
 # **Project Duration**
 ***
-April 4, 2018 - May 20, 2018
+April 4, 2018 - May 18, 2018
 
 # **Proponents**
 ***
