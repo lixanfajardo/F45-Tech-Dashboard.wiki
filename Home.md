@@ -25,12 +25,19 @@ Lastly we would like to thank Bywave Philippine Inc. Company for providing us th
 # **Credits**
 ***
 https://stackoverflow.com/
+
 https://www.youtube.com/
+
 https://www.udemy.com/
+
 https://developer.android.com/reference/org/w3c/dom/Document
+
 http://square.github.io/retrofit/
+
 https://apidocs.klipfolio.com/reference
+
 https://developers.freshdesk.com/api/
+
 Bywave Philippines Inc. logo is owned by the company and all right are reserved to them.
 
 
