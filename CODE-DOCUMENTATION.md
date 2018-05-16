@@ -35,7 +35,8 @@ set the timer
 
 Parameters:
 
-Variable Name:                                                                                                 Definition:
+Variable Name:                                                                                                 
+Definition:
 
 timeInMillis            the time that the CountdownTimerStart()
 
