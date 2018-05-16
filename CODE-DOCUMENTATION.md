@@ -24,51 +24,65 @@ _**Methods**_
 _**Methods**_
 
 **TicketVolumeController.Java**
+
 Creates the CountDownTimer.
 
 _**Methods**_
 
 **setTimer(long timeInMillis, long interval)**
+
 set the timer
 
 Parameters:
 
 Variable Name:          Definition:
+
 timeInMillis            the time that the CountdownTimerStart()
+
 long interval           the time that deducted in the CountDownTimer
 
 **TimerController(Context context)**
+
 creates the CountDownTimer.
 
 Parameters:
 
 Variable Name:          Definition:
+
 context                 inflates the timerview.xml
 
 **initComponents()**
+
 initialize timerFragment
 
 **setMinutesText(String text)**
+
 sets minutes
 
 Parameters:
 
 Variable Name:          Definition:
+
 text                    the minutes to be set.
 
 **showAlert()**
+
 it shows alert layout and play the audio alarm for 5 seconds.
 
 **hideAlert()**
+
 it hides the alert layout and stops the audio alarm after 5 seconds.
 
 **pauseCount()**
+
 pauses the CountDownTimer.
 
 **getTimeleft**
+
 gets time remaining.
 
 **getsLayout**
+
 gets Layout.
 
 **NotificationController.Java**
