@@ -13,7 +13,7 @@ _**Contains overridden methods namely:**_
 
 _**Custom methods namely:**_
 >**private Future makeGraphFuture()**
-
+* `Returns an ExecutorService that is Executors.newSingleThreadExecutor() that calls makeGraph() function `
 >**private Future updateTicketsFuture()**
 
 >**protected void makeGraph()**
