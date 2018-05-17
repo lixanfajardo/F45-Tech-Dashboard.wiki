@@ -2,13 +2,14 @@
 ***
 
 ## Main Activity
-***
+
 _**Contains overridden methods namely:**_
-> onCreate, onRestart, onStop, onDestroy, onBackPressed
+> onCreate, onRestart, onStop, onBackPressed
 
 * `onCreate will basically initialize and create all objects needed. It will also call the custom methods. `
 * `onRestart method will allow the timer to resume.`
 * `onStop method contains the line of code to pause the timer.`
+* `onBackPressed method will only allow the user exiting the app through the back button when pressed twice`
 
 _**Custom methods namely:**_
 >**private Future makeGraphFuture()**
