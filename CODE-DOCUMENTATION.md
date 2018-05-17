@@ -17,9 +17,9 @@ _**Custom methods namely:**_
 >**private Future updateTicketsFuture()**
 * `Returns an ExecutorService(Executors.newSingleThreadExecutor()) that submits a runnable that calls updateTickets() function and in this runnable it also compares the previous number of tickets and the current number of tickets and swaps them`
 >**protected void makeGraph()**
-
+* `makeGraph() - Sets the settings for the Bar Chart, Sets the Labels for the X & Y Axis`
 >**protected void startFreshdeskRequest()**
-
+* `startFreshdeskRequest() - This function starts all the request that is from Freshdesk.`
 >**protected void checkComplete()**
 
 >**protected void updateTickets()**
