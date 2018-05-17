@@ -35,22 +35,24 @@ set the timer
 
 Parameters:
 
-Variable Name:                                                                                                 
-Definition:
+Variable Name: timeInMillis                                                                                                  
 
-timeInMillis            the time that the CountdownTimerStart()
+Definition:    the time that the CountdownTimerStart()
 
-long interval           the time that deducted in the CountDownTimer
+Variable Name: long interval 
 
+Definition:    the time that deducted in the CountDownTimer         
+
+          
 **TimerController(Context context)**
 
 creates the CountDownTimer.
 
 Parameters:
 
-Variable Name:          Definition:
+Variable Name:   context          
 
-context                 inflates the timerview.xml
+Definition:      inflates the timerview.xml
 
 **initComponents()**
 
@@ -62,10 +64,10 @@ sets minutes
 
 Parameters:
 
-Variable Name:          Definition:
+Variable Name: text          
 
-text                    the minutes to be set.
-
+Definition: the minutes to be set.
+                   
 **showAlert()**
 
 it shows alert layout and play the audio alarm for 5 seconds.
@@ -109,11 +111,5 @@ _**Methods**_
 
 _**Methods**_
 
-## Animation Package
-***
-### Classes
-**MarqueeAnimation.Java**
-
-_**Methods**_
 
 
