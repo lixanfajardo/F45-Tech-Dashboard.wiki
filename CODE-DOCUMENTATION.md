@@ -112,7 +112,65 @@ Parameters:
 
 **NotificationController.Java**
 
+>
+
 _**Methods**_
+
+**NotificationController(String id,String subject, String source, String priority)**
+
+>
+
+Parameters:
+
+>Variable Name:id
+
+>Defintion:
+
+>Variable Name:source
+
+>Defintion:
+
+>Variable Name:priority
+
+>Defintion:
+
+**getPositon()**
+
+>
+
+**setPosition()**
+
+>
+
+Parameters:
+
+Variable Name:Position
+
+>
+
+**getID()**
+
+>gets the ID
+
+**getSubject()**
+
+>gets the subject
+
+**getSource()**
+
+>
+
+**getPriority()**
+
+>
+
+**getRead()**
+
+>
+
+**setRead()**
+
+>
 
 **NotificationAdapter.Java**
 
