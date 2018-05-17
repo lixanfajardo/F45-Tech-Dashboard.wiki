@@ -45,15 +45,15 @@ _**Methods**_
 
 _**Methods**_
 
-**TicketVolumeController.Java**
+>TicketVolumeController.Java
 
->Creates the CountDownTimer.
+* `Creates the CountDownTimer.
 
 _**Methods**_
 
-**setTimer(long timeInMillis, long interval)**
+>setTimer(long timeInMillis, long interval)**
 
->set the timer
+* `set the timer
 
 Parameters:
 
@@ -64,11 +64,10 @@ Parameters:
 >Variable Name: long interval 
 
 >Definition:    the time that deducted in the CountDownTimer         
-
           
-**TimerController(Context context)**
+>TimerController(Context context)
 
->creates the CountDownTimer.
+* `creates the CountDownTimer.
 
 Parameters:
 
@@ -76,13 +75,13 @@ Parameters:
 
 >Definition:      inflates the timerview.xml
 
-**initComponents()**
+>initComponents()
 
->initialize timerFragment
+* `initialize timerFragment
 
-**setMinutesText(String text)**
+>setMinutesText(String text)
 
->sets minutes
+* `ets minutes
 
 Parameters:
 
@@ -90,35 +89,35 @@ Parameters:
 
 >Definition: the minutes to be set.
                    
-**showAlert()**
+>showAlert()
 
->it shows alert layout and play the audio alarm for 5 seconds.
+* `it shows alert layout and play the audio alarm for 5 seconds.
 
-**hideAlert()**
+>hideAlert()
 
->it hides the alert layout and stops the audio alarm after 5 seconds.
+* `it hides the alert layout and stops the audio alarm after 5 seconds.
 
-**pauseCount()**
+>pauseCount()
 
->pauses the CountDownTimer.
+* `pauses the CountDownTimer.
 
-**getTimeleft**
+>getTimeleft()
 
->gets time remaining.
+* `gets time remaining.
 
-**getsLayout**
+>getsLayout()
 
->gets Layout.
+* `gets Layout.
 
-**NotificationController.Java**
+>NotificationController.Java
 
->
+* `
 
 _**Methods**_
 
-**NotificationController(String id,String subject, String source, String priority)**
+>NotificationController(String id,String subject, String source, String priority)
 
->
+* `
 
 Parameters:
 
@@ -134,43 +133,43 @@ Parameters:
 
 >Defintion:
 
-**getPositon()**
+>getPositon()
 
->
+* `
 
-**setPosition()**
+>setPosition()
 
->
+* `
 
 Parameters:
 
-Variable Name:Position
+>Variable Name:Position
 
->
+* `
 
-**getID()**
+>getID()
 
->gets the ID
+* `gets the ID
 
-**getSubject()**
+>getSubject()
 
->gets the subject
+* `gets the subject
 
-**getSource()**
+>getSource()
 
->
+* `
 
-**getPriority()**
+>getPriority()
 
->
+* `
 
-**getRead()**
+>getRead()
 
-> 
+* `
 
-**setRead()**
+>setRead()
 
->
+* `
 
 **NotificationAdapter.Java**
 
