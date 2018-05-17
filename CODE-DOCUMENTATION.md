@@ -3,6 +3,27 @@
 
 ## Main Activity
 ***
+_**Contains overridden methods namely:**_
+> onCreate, onRestart, onStop, onDestroy, onBackPressed
+
+* `onCreate will basically initialize and create all objects needed. It will also call the custom methods. `
+* `onRestart method will allow the timer to resume.`
+* `onStop method contains the line of code to pause the timer.`
+
+_**Custom methods namely:**_
+>**private Future makeGraphFuture()**
+
+>**private Future updateTicketsFuture()**
+
+>**protected void makeGraph()**
+
+>**protected void startFreshdeskRequest()**
+
+>**protected void checkComplete()**
+
+>**protected void updateTickets()**
+
+>**protected void startKlipfolio()**
 ### Methods
 
 ## Model Package
