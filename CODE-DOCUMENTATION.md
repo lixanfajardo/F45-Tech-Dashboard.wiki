@@ -2,29 +2,7 @@
 ***
 
 ## Main Activity
-
-_**Contains overridden methods namely:**_
-> onCreate, onRestart, onStop, onBackPressed
-
-* `onCreate will basically initialize and create all objects needed. It will also call the custom methods. `
-* `onRestart method will allow the timer to resume.`
-* `onStop method contains the line of code to pause the timer.`
-* `onBackPressed method will only allow the user exiting the app through the back button when pressed twice`
-
-_**Custom methods namely:**_
->**private Future makeGraphFuture()**
-* `Returns an ExecutorService that is Executors.newSingleThreadExecutor() that calls makeGraph() function `
->**private Future updateTicketsFuture()**
-
->**protected void makeGraph()**
-
->**protected void startFreshdeskRequest()**
-
->**protected void checkComplete()**
-
->**protected void updateTickets()**
-
->**protected void startKlipfolio()**
+***
 ### Methods
 
 ## Model Package
@@ -38,14 +16,11 @@ _**Methods**_
 
 _**Methods**_
 
+
 ## Controllers Package
 ***
 ### Classes
 **TimeController.Java**
-
-_**Methods**_
-
-**TicketVolumeController.Java**
 
 >Creates the CountDownTimer.
 
@@ -110,9 +85,96 @@ Parameters:
 
 >gets Layout.
 
-**NotificationController.Java**
+**TicketVolumeController.Java**
 
 _**Methods**_
+
+**TicketVolumeController(Context context)**
+
+>
+
+Parameters:
+
+>Variable Name: con
+
+>Definition:
+
+**initViews()**
+
+>initialize the ticked view.
+
+**setTicketVolumeText()**
+
+>sets the ticket volume.
+
+**setResponseTimeText**
+
+>set the response time.
+
+**getLayout()**
+
+>gets the ticket.xml
+
+**NotificationController.Java**
+>
+
+_**Methods**_
+
+**NotificationController(String id,String subject, String source, String priority)**
+
+>
+
+Parameters:
+
+>Variable Name:id
+
+>Defintion:
+
+>Variable Name:source
+
+>Defintion:
+
+>Variable Name:priority
+
+>Defintion:
+
+**getPositon()**
+
+>
+
+**setPosition()**
+
+>
+
+Parameters:
+
+Variable Name:Position
+
+>
+
+**getID()**
+
+>gets the ID
+
+**getSubject()**
+
+>gets the subject
+
+**getSource()**
+
+>
+
+**getPriority()**
+
+>
+
+**getRead()**
+
+>
+
+**setRead()**
+
+>
 
 **NotificationAdapter.Java**
 
