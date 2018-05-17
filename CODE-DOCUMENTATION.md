@@ -3,6 +3,24 @@
 
 ## Main Activity
 ***
+_**Contains overridden methods namely:**_
+> onCreate, onRestart, onStop, onDestroy, onBackPressed
+
+_**Custom methods namely:**_
+>**private Future makeGraphFuture()**
+
+>**private Future updateTicketsFuture()**
+
+>**protected void makeGraph()**
+
+>**protected void startFreshdeskRequest()**
+
+>**protected void checkComplete()**
+
+>**protected void updateTickets()**
+
+>**protected void startKlipfolio()**
+
 ### Methods
 
 ## Model Package
@@ -35,24 +53,22 @@ set the timer
 
 Parameters:
 
-Variable Name: timeInMillis                                                                                                  
+Variable Name:                                                                                                 
+Definition:
 
-Definition:    the time that the CountdownTimerStart()
+timeInMillis            the time that the CountdownTimerStart()
 
-Variable Name: long interval 
+long interval           the time that deducted in the CountDownTimer
 
-Definition:    the time that deducted in the CountDownTimer         
-
-          
 **TimerController(Context context)**
 
 creates the CountDownTimer.
 
 Parameters:
 
-Variable Name:   context          
+Variable Name:          Definition:
 
-Definition:      inflates the timerview.xml
+context                 inflates the timerview.xml
 
 **initComponents()**
 
@@ -64,10 +80,10 @@ sets minutes
 
 Parameters:
 
-Variable Name: text          
+Variable Name:          Definition:
 
-Definition: the minutes to be set.
-                   
+text                    the minutes to be set.
+
 **showAlert()**
 
 it shows alert layout and play the audio alarm for 5 seconds.
@@ -111,5 +127,11 @@ _**Methods**_
 
 _**Methods**_
 
+## Animation Package
+***
+### Classes
+**MarqueeAnimation.Java**
+
+_**Methods**_
 
 
