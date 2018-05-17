@@ -35,6 +35,8 @@ _**Custom methods namely:**_
 ` .`
 ***
 _**Methods**_
+
+>
 ***
 
 **TicketVolumeModel.Java**
@@ -55,7 +57,7 @@ _**Methods**_
 ***
 _**Methods**_
 
->setTimer(long timeInMillis, long interval)
+>public void setTimer(long timeInMillis, long interval)
 
 * `set the timer`
 
@@ -69,7 +71,7 @@ Parameters:
 
 `Definition:    the time that deducted in the CountDownTimer`         
           
->TimerController(Context context)
+>public TimerController(Context context)
 
 * `creates the CountDownTimer.`
 
@@ -79,11 +81,11 @@ Parameters:
 
 `Definition:      inflates the timerview.xml`
 
->initComponents()
+>private void initComponents()
 
 * `initialize timerFragment.`
 
->setMinutesText(String text)
+>public void setMinutesText(String text)
 
 * `sets minutes.`
 
@@ -93,23 +95,23 @@ Parameters:
 
 `Definition: the minutes to be set.`
                    
->showAlert()
+>public void showAlert()
 
 * `it shows alert layout and play the audio alarm for 5 seconds.`
 
->hideAlert()
+>public void hideAlert()
 
 * `it hides the alert layout and stops the audio alarm after 5 seconds.`
 
->pauseCount()
+>public void pauseCount()
 
 * `pauses the CountDownTimer.`
 
->getTimeleft()
+>public long getTimeleft()
 
 * `gets time remaining.`
 
->getsLayout()
+>public View getsLayout()
 
 * `gets Layout.`
 ***
@@ -119,6 +121,44 @@ Parameters:
 ` .`
 ***
 _**Methods**_
+
+>public TicketVolumeController(Context context)
+
+* ` .`
+
+Parameters:
+
+`Variable Name: context`
+
+`Definition: .`
+
+>private void initViews()
+
+` Initialize the tickect.xml view.`
+
+>public void setTicketVolumeText(String text)
+
+* ` set the the volume of the ticket.`
+
+Parameters:
+
+`Variable Name: text`
+
+`Definition: .`
+
+>public void setResponseTimeText(String text)
+
+* ` set the response time.`
+
+Parameter:
+
+`Variable Name: text`
+
+`Definition: .`
+
+>public View getLayout()
+
+*gets the layout. 
 ***
 
 **NotificationController.Java**
@@ -127,7 +167,7 @@ _**Methods**_
 ***
 _**Methods**_
 
->NotificationController(String id,String subject, String source, String priority)
+>public NotificationController(String id,String subject, String source, String priority)
 
 * ` .`
 
@@ -145,11 +185,11 @@ Parameters:
 
 `Defintion: .`
 
->getPositon()
+>public int getPositon()
 
 * ` .`
 
->setPosition(int position)
+>public void setPosition(int position)
 
 * ` .`
 
@@ -161,27 +201,27 @@ Parameters:
 
 * ` .`
 
->getID()
+>public int getID()
 
 * `gets the ID.`
 
->getSubject()
+>public String getSubject()
 
 * `gets the subject.`
 
->getSource()
+>public String getSource()
 
 * `gets the source.`
 
->getPriority()
+>public String getPriority()
 
 * `gets the priority.`
 
->getRead()
+>public boolean getRead()
 
 * `gets read.`
 
->setRead()
+>public void setRead()
 
 * `sets read.`
 ***
@@ -192,31 +232,169 @@ Parameters:
 ***
 _**Methods**_
 
->NotificationAdapter(Context context, List<NotificationController> notificationList)
+>public NotificationAdapter(Context context, List<NotificationController> notificationList)
+
+* ` .`
+
+Parameters:
+
+`Variable Name:context`
+
+`Definition: .`
+
+`Variable Name:notificationList`
+
+`Definition: .`
+
+>public void setNotificationList(List<NotificationController> notificationList)
+
+* ` .`
+
+Parameters:
+
+`Variable Name: notificationList`
+
+`Definition: .`
+
+>public NotificationViewHolder onCreateViewHolder(ViewGroup parent, int viewType)
+
+* ` .`
+
+Parameters:
+
+`Variable Name: parent`
+
+`Definition: .`
+
+`Variable Name: viewType`
+
+`Definition: .`
+
+>public void onBindViewHolder(final NotificationViewHolder holder, final int position)
+
+* ` .`
+
+Parameters:
+
+`Variable Name: holder`
+
+`Definition: .`
+
+`Variable Name: position`
+
+`Definition: .`
+
+>public int getItemCount()
+
+* ` get the item count.`
+
+>public NotificationViewHolder(View itemView)
+
+* ` .`
+
+Parameters:
+
+`Variable Name: itemView`
+
+`Definition: .`
+
+>public void onClick(View view)
+
+* ` .`
+
+Parameters:
+
+`Variable Name: View`
+
+`Definition: .`
 ***
 
 ## Interface Package
 ***
 ### Classes
-**TLSSocketFactory.Java**
+**TimerInterface.Java**
 
-` .`
+` creates the view of countdown timer and sets the CountdownTimer value.`
 ***
 _**Methods**_
+
+>public void setMinuteText(String text)
+
+* `sets minutes.`
+
+Parameters:
+
+`Variable Name: text`          
+
+`Definition: the minutes to be set.`
+
+>void setTimer(long time, long interval)
+
+* `set the timer`
+
+Parameters:
+
+`Variable Name: time`                                                                                                  
+
+`Definition:    the time that the CountdownTimerStart().`
+
+`Variable Name: interval `
+
+`Definition:    the time that deducted in the CountDownTimer` 
+
+>View getLayout();
+
+* ` gets the timerview.xml.`
+
+> void showAlert();
+
+* ` shows the alert method.`
 ***
 
 **RetrofitClient.Java**
 
-` .`
+` Fetches data from the API.`
 ***
-_**Methods**_
+_**Calls**_
+
+>@GET("/api/v2/tickets/")
+
+* ` gets data from the freshdesk.`
+
+> @GET("/v3/tv_reports/")
+
+* ` gets data from klipholio.`
 ***
 
-**AuthenticationInterceptor.Java**
+**TicketVolumeInterface.Java**
 
-` .`
+` creates the view of the volume of the ticket.`
 ***
 _**Methods**_
+>void setTicketVolumeText(String text)
+
+* ` set the the volume of the ticket.`
+
+Parameters:
+
+`Variable Name: text`
+
+`Definition: .`
+
+>void setResponseTimeText(String text)
+
+* ` set the response time.`
+
+Parameter:
+
+`Variable Name: text`
+
+`Definition: .`
+
+>View getLayout()
+
+* `gets the layout.`
+
 ***
 
 
