@@ -31,164 +31,193 @@ _**Custom methods namely:**_
 ***
 ### Classes
 **TVReportsValueModel.Java**
-
+ 
+` .`
+***
 _**Methods**_
+***
 
 **TicketVolumeModel.Java**
 
+` .`
+***
 _**Methods**_
+***
 
 ## Controllers Package
 ***
+
 ### Classes
 **TimeController.Java**
 
+`Creates the CountDownTimer.`
+
+***
 _**Methods**_
 
->TicketVolumeController.Java
+>setTimer(long timeInMillis, long interval)
 
-* `Creates the CountDownTimer.
-
-_**Methods**_
-
->setTimer(long timeInMillis, long interval)**
-
-* `set the timer
+* `set the timer`
 
 Parameters:
 
->Variable Name: timeInMillis                                                                                                  
+`Variable Name: timeInMillis`                                                                                                  
 
->Definition:    the time that the CountdownTimerStart()
+`Definition:    the time that the CountdownTimerStart()`
 
->Variable Name: long interval 
+`Variable Name: long interval `
 
->Definition:    the time that deducted in the CountDownTimer         
+`Definition:    the time that deducted in the CountDownTimer`         
           
 >TimerController(Context context)
 
-* `creates the CountDownTimer.
+* `creates the CountDownTimer.`
 
 Parameters:
 
->Variable Name:   context          
+`Variable Name:   context`          
 
->Definition:      inflates the timerview.xml
+`Definition:      inflates the timerview.xml`
 
 >initComponents()
 
-* `initialize timerFragment
+* `initialize timerFragment.`
 
 >setMinutesText(String text)
 
-* `ets minutes
+* `sets minutes.`
 
 Parameters:
 
->Variable Name: text          
+`Variable Name: text`          
 
->Definition: the minutes to be set.
+`Definition: the minutes to be set.`
                    
 >showAlert()
 
-* `it shows alert layout and play the audio alarm for 5 seconds.
+* `it shows alert layout and play the audio alarm for 5 seconds.`
 
 >hideAlert()
 
-* `it hides the alert layout and stops the audio alarm after 5 seconds.
+* `it hides the alert layout and stops the audio alarm after 5 seconds.`
 
 >pauseCount()
 
-* `pauses the CountDownTimer.
+* `pauses the CountDownTimer.`
 
 >getTimeleft()
 
-* `gets time remaining.
+* `gets time remaining.`
 
 >getsLayout()
 
-* `gets Layout.
+* `gets Layout.`
+***
 
->NotificationController.Java
+**TicketVolumeController.Java**
 
-* `
+` .`
+***
+_**Methods**_
+***
 
+**NotificationController.Java**
+
+ ` .`
+***
 _**Methods**_
 
 >NotificationController(String id,String subject, String source, String priority)
 
-* `
+* ` .`
 
 Parameters:
 
->Variable Name:id
+`Variable Name: id`
 
->Defintion:
+`Defintion: .`
 
->Variable Name:source
+`Variable Name: source`
 
->Defintion:
+`Defintion: .`
 
->Variable Name:priority
+`Variable Name: priority`
 
->Defintion:
+`Defintion: .`
 
 >getPositon()
 
-* `
+* ` .`
 
->setPosition()
+>setPosition(int position)
 
-* `
+* ` .`
 
 Parameters:
 
->Variable Name:Position
+`Variable Name:position`
 
-* `
+`Definition:    .`
+
+* ` .`
 
 >getID()
 
-* `gets the ID
+* `gets the ID.`
 
 >getSubject()
 
-* `gets the subject
+* `gets the subject.`
 
 >getSource()
 
-* `
+* `gets the source.`
 
 >getPriority()
 
-* `
+* `gets the priority.`
 
 >getRead()
 
-* `
+* `gets read.`
 
 >setRead()
 
-* `
+* `sets read.`
+***
 
 **NotificationAdapter.Java**
 
+` .`
+***
 _**Methods**_
+
+>NotificationAdapter(Context context, List<NotificationController> notificationList)
+***
 
 ## Interface Package
 ***
 ### Classes
 **TLSSocketFactory.Java**
 
+` .`
+***
 _**Methods**_
+***
 
 **RetrofitClient.Java**
 
+` .`
+***
 _**Methods**_
+***
 
 **AuthenticationInterceptor.Java**
 
+` .`
+***
 _**Methods**_
+***
 
 
 
