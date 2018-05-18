@@ -21,9 +21,9 @@ _**Custom methods namely:**_
 >**protected void startFreshdeskRequest()**
 * `startFreshdeskRequest() - This function starts all the request that is from Freshdesk.`
 >**protected void checkComplete()**
-
+* `checkComplete() - This function checks if the freshdesk request is already complete and/or the pages is already null.`
 >**protected void updateTickets()**
-
+* `updateTickets() - This function is also called when updateTicketsfuture() is called so as to update the tickets including the notifications.`
 >**protected void startKlipfolio()**
 * `startKlipfolio() - this function starts all the request that is from Klipolio.`
 ### Methods
