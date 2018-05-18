@@ -25,6 +25,7 @@ _**Custom methods namely:**_
 >**protected void updateTickets()**
 
 >**protected void startKlipfolio()**
+* `startKlipfolio() - this function starts all the request that is from Klipolio.`
 ### Methods
 
 ## Model Package
