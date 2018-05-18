@@ -31,20 +31,9 @@ _**Custom methods namely:**_
 ## Model Package
 ***
 ### Classes
-**TVReportsValueModel.Java**
- 
-` .`
-***
-_**Methods**_
-
->
-***
 
 **TicketVolumeModel.Java**
-
-` .`
-***
-_**Methods**_
+`Contains the Pojo for Freshdesk`
 ***
 
 ## Controllers Package
