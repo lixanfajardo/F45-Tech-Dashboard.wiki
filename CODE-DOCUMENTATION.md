@@ -33,7 +33,7 @@ _**Custom methods namely:**_
 ### Classes
 
 **TicketVolumeModel.Java**
-`Contains the Pojo for Freshdesk`
+* `Contains the Pojo for Freshdesk`
 ***
 
 ## Controllers Package
