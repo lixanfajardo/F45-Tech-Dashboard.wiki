@@ -379,7 +379,7 @@ Parameters:
 
 `Variable Name: text`
 
-`Definition: .`
+`Definition: the value of the volume of the text.`
 
 >void setResponseTimeText(String text)
 
@@ -389,7 +389,7 @@ Parameter:
 
 `Variable Name: text`
 
-`Definition: .`
+`Definition: the value of the response time.`
 
 >View getLayout()
 
