@@ -110,21 +110,9 @@ _**Methods**_
 
 * ` set the the volume of the ticket.`
 
-Parameters:
-
-`Variable Name: text`
-
-`Definition: .`
-
 >public void setResponseTimeText(String text)
 
-* ` set the response time.`
-
-Parameter:
-
-`Variable Name: text`
-
-`Definition: .`
+* ` set the response time of tickets.`
 
 >public View getLayout()
 
@@ -133,43 +121,17 @@ Parameter:
 
 **NotificationController.Java**
 
- ` .`
+ ` Manages the notification.`
 ***
 _**Methods**_
 
->public NotificationController(String id,String subject, String source, String priority)
-
-* ` .`
-
-Parameters:
-
-`Variable Name: id`
-
-`Defintion: .`
-
-`Variable Name: source`
-
-`Defintion: .`
-
-`Variable Name: priority`
-
-`Defintion: .`
-
 >public int getPositon()
 
-* ` .`
+* ` gets position.`
 
 >public void setPosition(int position)
 
-* ` .`
-
-Parameters:
-
-`Variable Name:position`
-
-`Definition:    .`
-
-* ` .`
+* ` sets position.`
 
 >public int getID()
 
@@ -299,12 +261,6 @@ Parameters:
 >void setResponseTimeText(String text)
 
 * ` set the response time.`
-
-Parameter:
-
-`Variable Name: text`
-
-`Definition: the value of the response time.`
 
 >View getLayout()
 
