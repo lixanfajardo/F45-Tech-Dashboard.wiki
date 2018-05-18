@@ -71,17 +71,7 @@ Parameters:
 `Variable Name: long interval `
 
 `Definition:    the time that deducted in the CountDownTimer`         
-          
->public TimerController(Context context)
-
-* `creates the CountDownTimer.`
-
-Parameters:
-
-`Variable Name:   context`          
-
-`Definition:      inflates the timerview.xml`
-
+         
 >private void initComponents()
 
 * `initialize timerFragment.`
@@ -119,19 +109,9 @@ Parameters:
 
 **TicketVolumeController.Java**
 
-` .`
+` creates and control the data of ticket fetch on the api.`
 ***
 _**Methods**_
-
->public TicketVolumeController(Context context)
-
-* ` .`
-
-Parameters:
-
-`Variable Name: context`
-
-`Definition: .`
 
 >private void initViews()
 
