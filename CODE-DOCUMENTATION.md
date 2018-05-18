@@ -202,81 +202,26 @@ Parameters:
 ***
 _**Methods**_
 
->public NotificationAdapter(Context context, List<NotificationController> notificationList)
-
-* ` .`
-
-Parameters:
-
-`Variable Name:context`
-
-`Definition: .`
-
-`Variable Name:notificationList`
-
-`Definition: .`
-
 >public void setNotificationList(List<NotificationController> notificationList)
 
-* ` .`
-
-Parameters:
-
-`Variable Name: notificationList`
-
-`Definition: .`
+* `This sets the notification list and notifies if data has changed`
 
 >public NotificationViewHolder onCreateViewHolder(ViewGroup parent, int viewType)
 
-* ` .`
-
-Parameters:
-
-`Variable Name: parent`
-
-`Definition: .`
-
-`Variable Name: viewType`
-
-`Definition: .`
+* `This inflates the recycler view layout.`
 
 >public void onBindViewHolder(final NotificationViewHolder holder, final int position)
 
-* ` .`
-
-Parameters:
-
-`Variable Name: holder`
-
-`Definition: .`
-
-`Variable Name: position`
-
-`Definition: .`
+* `This function sets the priority, source, and subject from the API.`
 
 >public int getItemCount()
 
-* ` get the item count.`
+* ` This gets the total number of items.`
 
 >public NotificationViewHolder(View itemView)
 
-* ` .`
+* `This initializes and sets the R.id of the objects to be used in the class`
 
-Parameters:
-
-`Variable Name: itemView`
-
-`Definition: .`
-
->public void onClick(View view)
-
-* ` .`
-
-Parameters:
-
-`Variable Name: View`
-
-`Definition: .`
 ***
 
 ## Interface Package
